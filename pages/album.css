@@ -1,0 +1,221 @@
+/* Reset and Body */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #222;
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f7c600;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a.active,
+nav ul li a:hover {
+  color: #fbb03b;
+}
+
+/* Album Section */
+.album-section {
+  padding: 50px 0;
+  background-color: hsla(0, 82%, 44%, 0.353);
+  text-align: center;
+  margin-left: 9px;
+}
+.album-section h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+  color: #222222;
+}
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* Album Card */
+.album-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  transition: transform 0.3s ease;
+ 
+}
+.album-card:hover {
+  transform: translateY(-5px);
+}
+.album-card img {
+  width: 100%;
+  box-sizing: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.album-card h3 {
+  color: #fbb03b;
+  margin-bottom: 5px;
+}
+.album-card p {
+  color: #140101;
+  margin-bottom: 10px;
+}
+.album-card a {
+  display: inline-block;
+  background-color: #fbb03b;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.album-card a:hover {
+  background-color: #e09e2d;
+}
+
+.tutorial-section {
+  background-color: #f4f4fc;
+  padding: 50px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.tutorial-heading {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #6a0dad;
+}
+
+.tutorial-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.tutorial-card {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 280px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.tutorial-card:hover {
+  transform: scale(1.05);
+}
+
+.tutorial-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.tutorial-card h3 {
+  font-size: 20px;
+  margin: 15px 0 8px;
+  color: #333;
+}
+
+.tutorial-card p {
+  font-size: 14px;
+  color: #555;
+  padding: 0 15px 15px;
+}
+
+
+.gospel-footer {
+
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px 10px;
+  font-family: Arial, sans-serif;
+
+}
+
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container > div {
+  flex: 1 1 250px;
+  margin: 20px;
+}
+
+.footer-container h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-container p,
+.footer-container a {
+  color: lab(94.4% 1.34 0.46);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-container a:hover {
+  color: #fff;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.social-icons a {
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  color: #aaa;
+}
+

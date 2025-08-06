@@ -1,0 +1,228 @@
+/* Reset and Body */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #222;
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f7c600;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 12px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background-color: #f7c600;
+  color: #222;
+  border-radius: 4px;
+}
+
+/* Artistes Section */
+.artistes-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.artistes-section h1 {
+  margin-bottom: 30px;
+  font-size: 2px;
+  color: #dc4343b7;
+}
+
+.artistes-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.artiste-card {
+  background: #f234343e;
+  border: 1px solid Z#eb0808ab;
+  border-radius: 10px;
+  width: 280px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.artiste-card:hover {
+  transform: translateY(-5px);
+}
+
+.artiste-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.artiste-card h3 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.artiste-card p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.artiste-card a {
+  text-decoration: none;
+  color: #f7c600;
+  font-weight: bold;
+}
+.featuring-artistes-section {
+  background-color: #fff8f0;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.featuring-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #8b0000;
+}
+
+.artistes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.artiste-card {
+  width: 200px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.artiste-card:hover {
+  transform: scale(1.05);
+}
+
+.artiste-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.artiste-card h3 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.artiste-card p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+
+.gospel-footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px 10px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container > div {
+  flex: 1 1 250px;
+  margin: 20px;
+}
+
+.footer-container h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-container p,
+.footer-container a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-container a:hover {
+  color: #fff;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.social-icons a {
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  color: #aaa;
+}
+
+
+
+
+
+
+
+
